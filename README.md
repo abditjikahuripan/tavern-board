@@ -6,7 +6,7 @@ Tavern Board is a quest board for the gnome tavern, built on **Gno.land** for th
 
 > Built by a Quran teacher from Bandung, Indonesia, who teaches neighbourhood kids in the evenings and builds on-chain after class. In my village, small jobs run on trust and a handshake — Tavern Board is that handshake, written in Gno, where the board itself keeps the promise.
 
-![Tavern Board](docs/screenshot-title.png)
+![Tavern Board — every village has a notice board, ours pays](docs/banner.png)
 
 - **▶ Live on Onyx testnet (open it — the board renders right there):** https://onyx.testnets.gno.land/r/g1fzxftmg64d066aqkzqc02suqfjtdnsd65dsg4j/tavernboard
 - **🎬 Demo video (1:43):** [docs/tavern-board-demo.mp4](docs/tavern-board-demo.mp4)
